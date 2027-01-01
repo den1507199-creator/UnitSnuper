@@ -483,7 +483,9 @@ local function loadSettings()
             end
         end
     end
-endlocal function getMarketMain()
+end
+
+local function getMarketMain()
     local lobby = playerGui:FindFirstChild("Lobby")
     local market = lobby and lobby:FindFirstChild("MarketplaceFrame")
     local mp = market and market:FindFirstChild("MarketplaceMain")
@@ -895,7 +897,9 @@ local function categoryFromLot(lot, unitName)
     end
 
     return "Regular"
-    endlocal function tryPurchase(lot, unitName, category, price, priceText)
+end
+
+local function tryPurchase(lot, unitName, category, price, priceText)
     if not autoBuy or buying or not lot or not lot.Parent then
         return false
     end
